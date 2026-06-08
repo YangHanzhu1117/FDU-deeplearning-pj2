@@ -1,0 +1,17 @@
+# 忽略系统自动生成的垃圾文件
+.DS_Store
+.vscode/
+
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+
+# 忽略大作业训练出来的模型权重（非常重要，大文件会导致 push 失败）
+*.pth
+codes/Task1_Custom/reports/models/
+
+# 忽略下载的数据集（防止把整个 CIFAR-10 扔进 Git）
+codes/VGG_BatchNorm/data/cifar-10-batches-py/
+data/
+*.tar.gz
+*.zip
